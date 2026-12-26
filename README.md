@@ -52,3 +52,7 @@ Ask for something like:
 | [verify-and-release.md](skills/tactile-app/references/verify-and-release.md) | Looking at motion frame by frame, tests, release traps |
 
 Written for SwiftUI, UIKit and Metal on recent iOS. The ideas carry over to other platforms.
+
+## License
+
+[MIT](LICENSE). It covers this skill and its snippets, not the Lockbox and Reel apps.
